@@ -89,8 +89,15 @@ src/test/java/com/village/assetmapping/     API tests
 | `PATCH` | `/api/reports/{id}/status` | Update report status |
 | `PATCH` | `/api/reports/{id}/schedule` | Set or clear a maintenance date |
 
+
+
 Asset categories: `WATER_RESOURCE`, `ROAD_BRIDGE`, `SCHOOL_HEALTH`, `AGRICULTURE`, `PUBLIC_BUILDING`, `STREETLIGHT`, `DRAINAGE`.
 
 Asset conditions: `GOOD`, `NEEDS_REPAIR`, `DAMAGED`.
 
 Report priorities: `LOW`, `MEDIUM`, `HIGH`. Report statuses: `OPEN`, `IN_PROGRESS`, `RESOLVED`.
+
+
+Author
+
+Chandan T S GitHub · LinkedIn · Portfolio

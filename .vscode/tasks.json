@@ -1,0 +1,65 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Build Village Asset Mapping System",
+			"type": "shell",
+			"command": "mvn",
+			"args": [
+				"test"
+			],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Run Village Asset Mapping System",
+			"type": "shell",
+			"command": "mvn",
+			"args": [
+				"spring-boot:run"
+			],
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Run village asset mapping server",
+			"type": "shell",
+			"command": "java",
+			"args": [
+				"-jar",
+				"target\\village-asset-mapping-1.0.0.jar"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "Verify village mapping HTTP status",
+			"type": "shell",
+			"command": "curl.exe",
+			"args": [
+				"-sS",
+				"-o",
+				"NUL",
+				"-w",
+				"HTTP %{http_code}",
+				"http://localhost:8080"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Verify localhost endpoint",
+			"type": "shell",
+			"command": "Invoke-WebRequest",
+			"args": [
+				"-Uri",
+				"http://localhost:8080",
+				"-UseBasicParsing"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		}
+	]
+}
